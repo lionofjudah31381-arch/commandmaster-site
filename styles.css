@@ -452,3 +452,25 @@ li + li {
     margin-left: 0;
   }
 }
+
+
+/* Ownership notice — additive only, 2026-12-07 */
+.footer-notice {
+  max-width: var(--max);
+  margin: 1.5rem auto 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(196, 161, 90, 0.28);
+  color: #c4c0b8;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.footer-notice .ownership-page-link {
+  display: inline-block;
+  margin-top: 0.45rem;
+}
+
+.notice-block p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
